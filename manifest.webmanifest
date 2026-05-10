@@ -1,0 +1,16 @@
+{
+  "name": "Connect! Challenge",
+  "short_name": "Connect!",
+  "description": "A 21-day LinkedIn growth program for students and young professionals.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f7fbf4",
+  "theme_color": "#032f25",
+  "icons": [
+    {
+      "src": "images/connect-logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
